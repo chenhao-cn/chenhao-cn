@@ -30,19 +30,23 @@
 
 | 项目 | 说明 |
 | --- | --- |
-| [makefun-token-radar-01](https://github.com/ch3423368-cell/makefun-token-radar-01) | 代币上线雷达：198 个协议按隐含估值排名 |
-| [makefun-rubiks-cube-20261206](https://github.com/ch3423368-cell/makefun-rubiks-cube-20261206) | 魔方求解器（TypeScript） |
-| [makefun-tiny-checkers-20261201](https://github.com/ch3423368-cell/makefun-tiny-checkers-20261201) | 4KB 以内的跳棋引擎（Python） |
-| [makefun-news-image-20261206](https://github.com/ch3423368-cell/makefun-news-image-20261206) | 一张图看懂一天的世界新闻 |
+| [chronic-disease-prediction](https://github.com/chenhao-cn/chronic-disease-prediction) | 🎓 毕业设计：慢性病风险预测与可视化分析平台（Flask + 机器学习 + Chart.js，Web + 桌面版） |
+| [makefun-token-radar-01](https://github.com/chenhao-cn/makefun-token-radar-01) | 代币上线雷达：198 个协议按隐含估值排名 |
+| [makefun-rubiks-cube-20261206](https://github.com/chenhao-cn/makefun-rubiks-cube-20261206) | 魔方求解器（TypeScript） |
+| [makefun-tiny-checkers-20261201](https://github.com/chenhao-cn/makefun-tiny-checkers-20261201) | 4KB 以内的跳棋引擎（Python） |
+| [makefun-news-image-20261206](https://github.com/chenhao-cn/makefun-news-image-20261206) | 一张图看懂一天的世界新闻 |
 
-## 📊 GitHub 数据
+## 📊 常用语言
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ch3423368-cell&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ch3423368-cell&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chenhao-cn&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 
 </div>
+
+## 📬 联系我
+
+- 📧 邮箱：[2910651717@qq.com](mailto:2910651717@qq.com)
 
 ---
 
